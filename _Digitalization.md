@@ -1,1 +1,0 @@
-These documents are written for volunteers who joined digitalization of foochow-idioms.
