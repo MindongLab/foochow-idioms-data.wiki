@@ -1,0 +1,50 @@
+This documation is for volunteers who joined digitalization of *中国谚语集成福建卷・福州市鼓楼区分卷* (福州鼓楼区民间文学三集成编委会, 1989).
+
+---
+
+感谢参与本书电子化。除本文档外，还有分发两个文件：
+
+![两份录入必需的文件。](https://raw.githubusercontent.com/Guanchishan/PictureBed/master/image/20191117085456.png)
+
+需要做的，便是将pdf文件内分工的内容录入xlsx文件内。
+
+打开xlsx文件，会看到栏头如下：
+
+![录入表单的栏头。](https://raw.githubusercontent.com/Guanchishan/PictureBed/master/image/20191117085455.png)
+
+上列项目分别对应的内容如图：
+
+![这是一条示例谚语。](https://raw.githubusercontent.com/Guanchishan/PictureBed/master/image/20191117085457.png)
+
+则按字录入：
+
+| 序号 | 谚语 | 原谚 | 拼音 | 注释 | 释义 | 附记 | 市县 | 大类 | 小类 | 页码 |
+| ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| 284 | 乞丐嫌麻疯病人臭腥味。 | 乞食嫌枯老①臭腥臊。 | 枯老念gū lō。 | ①麻疯病患者。 | 自己肮脏还嫌别人臭味。 |  | 福州市 | 事理类 | 爱憎 | 38 |
+
+“附记”一栏，因无从录入，直接留空便可。
+
+本谚在〈事理类〉章下的“爱憎”节，故如上表所示填入“大类”“小类”栏。页码填本谚在本书的页码。跨页的则填如“15-16”。
+
+需要注意的是，“市县”并不总是福州市。如下图，即为鼓楼区。
+
+![本谚语的市县信息为鼓楼区。](https://raw.githubusercontent.com/Guanchishan/PictureBed/master/image/20191117085459.png)
+
+有时你会看到谚语下方没有“注解”，但是有“语解”，这时把“语解”的内容填入“注解”即可。
+
+![本谚语没有注解，但是有语解。](https://raw.githubusercontent.com/Guanchishan/PictureBed/master/image/20191117085458.png)
+
+本书电子化过程中会用到以下特殊字符：
+- ①②③④⑤⑥⑦⑧⑨⑩
+- āáǎàâ
+- ōóǒòô
+- ēéěèê
+- īíǐìî
+- ūúǔùû
+- ǖǘǚǜ
+
+打不出的汉字，宜善用字海网的[拼字功能](http://yedict.com/zslistlf.asp)。
+
+---
+
+This document is published under [CC 0](https://creativecommons.org/choose/zero/).
