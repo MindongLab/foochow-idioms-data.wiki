@@ -1,4 +1,4 @@
-This documation is for volunteers who joined digitalization of *中国谚语集成福建卷・福州市鼓楼区分卷* (福州鼓楼区民间文学三集成编委会, 1989).
+This documation is for volunteers who joined digitalization of *[中国谚语集成福建卷・福州市鼓楼区分卷](https://www.wikidata.org/wiki/Q75206812)* (福州鼓楼区民间文学三集成编委会, 1989).
 
 ---
 
