@@ -30,9 +30,11 @@ This documation is for volunteers who joined digitalization of *[中国谚语集
 
 ![本谚语的市县信息为鼓楼区。](https://raw.githubusercontent.com/Guanchishan/PictureBed/master/image/20191117085459.png)
 
-有时你会看到谚语下方没有“注解”，但是有“语解”，这时把“语解”的内容填入“注解”即可。
+有时谚语下方没有“注解”，但是有“语解”，这时把“语解”的内容填入“注解”即可。
 
 ![本谚语没有注解，但是有语解。](https://raw.githubusercontent.com/Guanchishan/PictureBed/master/image/20191117085458.png)
+
+有时谚语序号的编排存在乱序的现象。如第55页收录了第411条至第419条谚语；但在第56页，收录的是第432条至第440条。而在第57页至第58页，则收录了第420条至第431条。这种情况下，径直按原文录入即可。
 
 本书电子化过程中会用到以下特殊字符：
 - ①②③④⑤⑥⑦⑧⑨⑩
