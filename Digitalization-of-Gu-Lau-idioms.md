@@ -1,5 +1,7 @@
 This documation is for volunteers who joined digitalization of *[中国谚语集成福建卷・福州市鼓楼区分卷](https://www.wikidata.org/wiki/Q75206812)* (福州鼓楼区民间文学三集成编委会, 1989).
 
+This work has been [done](https://github.com/MindongLab/foochow-idioms-data/blob/master/中国谚语集成福建卷・福州市鼓楼区分卷/content.csv). _Sing-ku lau_ (thank you), all the volunteers!
+
 ---
 
 感谢参与本书电子化。除本文档外，还有分发两个文件：
