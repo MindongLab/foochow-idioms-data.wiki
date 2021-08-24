@@ -78,7 +78,7 @@ This documation is for volunteers who joined digitalization of _中国歌谣集�
 
 录入时**不需要**按照原书的排版分行，注意正确录入编号与标点即可。
 
-有时编号不作阿拉伯数字，如图。
+有时原书编号不作阿拉伯数字，如图。
 
 ![编号不作阿拉伯数字的例子。](https://raw.githubusercontent.com/Guanchishan/PictureBed/master/image/202108250308330.png)
 
