@@ -8,9 +8,11 @@ This documation is for volunteers who joined digitalization of _中国歌谣集�
 
 ## 项目内容
 
-感谢参与本书电子化。除本文档外，还会分发两个文件：
+感谢参与本书电子化。除本文档外，还会分发四个文件：
 
 ![两份录入必需的文件。](https://raw.githubusercontent.com/Guanchishan/PictureBed/master/image/202108250103332.png)
+
+以及所分配页面的图片版及其OCR识别文字。如果浏览图片会比浏览pdf文件更方便，则可以利用图片。
 
 需要做的，便是将pdf文件内分工的内容录入xlsx文件内。
 
