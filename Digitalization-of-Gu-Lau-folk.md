@@ -22,7 +22,7 @@ This documation is for volunteers who joined digitalization of _中国歌谣集�
 
 以下逐项解释。
 
-## 录入格式
+## 录入表单格式
 
 ### 标题
 
@@ -277,7 +277,7 @@ Excel软件可能会把相关文本识别成月日，导致格式错乱。这时
 ## 特殊字符
 
 本书电子化过程中会用到以下特殊字符：
-- ①②③④⑤⑥⑦⑧⑨⑩
+- ①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳
 - āáǎàâ
 - ōóǒòô
 - ēéěèê
@@ -287,11 +287,29 @@ Excel软件可能会把相关文本识别成月日，导致格式错乱。这时
 
 打不出的汉字，宜善用字海网的[拼字功能](http://yedict.com/zslistlf.asp)。
 
+如果有文字无unicode，则进行字形描述，如图。
+
+![](https://raw.githubusercontent.com/Guanchishan/PictureBed/master/image/202108270113088.JPG)
+
+则作`⿰亻鞋`。
+
+## 半、全角
+
+![括号的示意图。](https://raw.githubusercontent.com/Guanchishan/PictureBed/master/image/202108270119183.png)
+
+如图，则作半角括号。
+
+## 干净的数据
+
+如果使用Excel等软件编辑，并用在GitHub pull requests以外的方式直接将电子文档发给项目统筹人的话，则无视本章。
+
+如是使用源代码编辑软件，则需注意在`.tsv`文件末尾留一个空行，再于GitHub pull requests。如是方便于提交时生成干净的提交报告。
+
 ## 提交方式
 
 志愿者有两种方式提交自己的贡献。
 
-若有GitHub账户，且熟悉其操作方式，可直接贡献至本库。本书的电子化文档路径为`中国歌谣集成福建卷・福州市鼓楼区分卷/content.tsv`。
+若有GitHub账户，且熟悉其操作方式，可直接pull requests至本库。本书的电子化文档路径为`中国歌谣集成福建卷・福州市鼓楼区分卷/content.tsv`。
 
 若非，则请直接联系项目统筹人，寻求帮助。
 
