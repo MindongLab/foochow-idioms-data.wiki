@@ -36,6 +36,12 @@ This documation is for volunteers who joined digitalization of _中国歌谣集�
 
 有时在标题下方，可见被括弧括起来的副标题。则略去括号，将副标题录入。
 
+如果出现被括弧括起来的文本有一个以上的情况，如图。
+
+![被括弧括起来的文本有一个以上的情况。](https://raw.githubusercontent.com/Guanchishan/PictureBed/master/image/202109050047026.png)
+
+则舍弃`二首`。因为通过合理填写[节标题](#节标题)，读者能够明白该题目下有两首歌谣。
+
 ### 节标题
 
 有时会有同题的多节独立歌谣，如图。
