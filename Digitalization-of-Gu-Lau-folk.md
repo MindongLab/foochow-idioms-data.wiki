@@ -40,7 +40,7 @@ This documation is for volunteers who joined digitalization of _中国歌谣集�
 
 ![被括弧括起来的文本有一个以上的情况。](https://raw.githubusercontent.com/Guanchishan/PictureBed/master/image/202109050049479.png)
 
-则舍弃`二首`。因为通过合理填写[节标题](#节标题)，读者能够明白该题目下有两首歌谣。
+则舍弃“二首”。因为通过合理填写[节标题](#节标题)，读者能够明白该题目下有两首歌谣。
 
 ### 节标题
 
